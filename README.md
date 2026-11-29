@@ -174,6 +174,8 @@ Authentication · Authorization · RBAC · REST APIs · Database Design · Multi
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="32" alt="Jest" />
   &nbsp;
+   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitest/vitest-original.svg" height="32" alt="Vitest" />
+  &nbsp;
   <img src="https://skillicons.dev/icons?i=c" height="32" alt="C" />
   &nbsp;
   <img src="https://cdn.simpleicons.org/python/3776AB" height="32" alt="Python" />
